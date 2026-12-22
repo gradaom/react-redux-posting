@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "dependencies": {
-    "@mswjs/data": "^0.8.4",
+    "@mswjs/data": "^0.16.2",
     "@reduxjs/toolkit": "https://pkg.csb.dev/reduxjs/redux-toolkit/commit/27edeffb/@reduxjs/toolkit",
     "@rtk-query/graphql-request-base-query": "https://pkg.csb.dev/reduxjs/redux-toolkit/commit/27edeffb/@rtk-query/graphql-request-base-query",
     "@testing-library/jest-dom": "^5.16.1",
@@ -14,7 +14,7 @@
     "faker": "^4.1.0",
     "miragejs": "^0.1.35",
     "mock-socket": "^9.0.3",
-    "msw": "^0.36.3",
+    "msw": "^3.0.13",
     "react": "^17",
     "react-dom": "^17",
     "react-redux": "^7.2.8",
