@@ -24,8 +24,8 @@
     "txtgen": "^2.2.4"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
@@ -49,5 +49,10 @@
   },
   "msw": {
     "workerDirectory": "public"
+  },
+  "overrides": {
+    "react-scripts": {
+      "fsevents@1.2.4": "1.2.13"
+    }
   }
 }
