@@ -49,5 +49,10 @@
   },
   "msw": {
     "workerDirectory": "public"
+  },
+  "overrides": {
+    "react-scripts": {
+      "fsevents@1.2.4": "1.2.13"
+    }
   }
 }
